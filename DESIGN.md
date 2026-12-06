@@ -12,4 +12,4 @@ The Solstice Arc: a dashed sun path that fills as the guest moves through the bo
 ## Assets
 18 self-made SVGs in images/ (self-made, free to use here). Placeholders until real photos arrive. Logo: to be made in Phase 4 as a self-made SVG.
 ## Open
-Real contact details go in one config file (Lebanon +961 70 769 793 for WhatsApp and phone; email abedsaeed012@gmail.com). Not yet in code.
+Real contact details (WhatsApp, phone, email) go in one config file in Phase 6. They are kept out of these notes.

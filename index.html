@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amber Cove Hotel</title>
+    <meta name="description" content="Amber Cove Hotel. Concept website with demo content." />
+    <meta name="theme-color" content="#FBF3E4" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Applies the saved theme before first paint (no flash). Storage may be blocked, so every access is in try/catch.
+      (function () {
+        var themes = { light: '#FBF3E4', dark: '#0F1C2B', contrast: '#FFFFFF' };
+        var t = 'light';
+        try { var s = localStorage.getItem('acv-theme'); if (s && themes[s]) t = s; } catch (e) {}
+        var d = document.documentElement;
+        d.setAttribute('data-theme', t);
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute('content', themes[t]);
+        var l = 'en';
+        try { var sl = localStorage.getItem('acv-lang'); if (sl === 'ar') l = 'ar'; } catch (e) {}
+        d.setAttribute('lang', l); d.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

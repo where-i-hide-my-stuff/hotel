@@ -84,4 +84,4 @@ table{border-collapse:collapse;width:100%;font-size:12.5px;margin:6px 0}td,th{bo
 <div class="rec"><b>My recommendation: A, Sunlit Arc.</b> It is the most distinctive, matches the drawn images and your "bright, creative, animated" brief, and still puts the booking bar on the first screen. Choose C if booking speed matters more than personality. Choose B if you want an editorial, more premium feel.</div>
 <p class="spec">All three pass WCAG AA in the checks above. Dark and high contrast themes are built in Phase 4 and measured then. Arabic RTL is not shown here because you chose English first. Screenshots are taken in Chrome; Google Fonts may fall back to system fonts there.</p></div>
 </html>'''
-open(os.path.join(os.path.dirname(__file__),'..','comparison.html'),'w').write(html)
+open(os.path.join(os.path.dirname(__file__),'..','docs','comparison.html'),'w').write(html)

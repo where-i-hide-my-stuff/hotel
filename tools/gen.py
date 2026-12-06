@@ -1,5 +1,5 @@
 import random, math, os
-OUT=os.path.join(os.path.dirname(__file__),'..','images')
+OUT=os.path.join(os.path.dirname(__file__),'..','public','images')
 C=dict(cream='#FBF3E4',sand='#F0DDB8',dsand='#E3C48C',ocean='#1F6F9C',lo='#7FC4D8',deep='#134E73',teal='#2A9D8F',coral='#F26B4F',sun='#FFB43B',olive='#6B8F3A',dolive='#4B6B28',ink='#1E2A3A',terra='#D9774C',wall='#FFF8EC',shade='#EBD9B8',sky1='#FFE9C7',sky2='#BDE3EF',pink='#F7B79A',stone='#C9B28A')
 def wrap(w,h,title,body,defs=''):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{title}"><title>{title}</title><defs>{defs}</defs>{body}</svg>'
