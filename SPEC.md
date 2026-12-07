@@ -52,3 +52,11 @@ Items marked (default) are what I chose because you said "you choose".
 2. WhatsApp number, email and phone.
 3. Real photos, room names, prices and policies, when you have them.
 4. Whether to add Arabic now or later.
+
+## 11. PROPOSED AMENDMENT (needs your approval): small backend, Option 1
+- Replaces the "out of scope: backend, database" line in section 2.
+- What it does: stores a stay REQUEST (dates, room, name, contact, note) and refuses a request whose dates overlap an already held room. Overlap is blocked in PostgreSQL itself (range type with an exclusion constraint), not only in code.
+- What it does not do: it never confirms a stay. A request is "pending" until the hotel marks it. No payments, no card data, no accounts for guests.
+- Needs: a PostgreSQL host and an API host. Cloudflare Pages alone cannot run it. Free-tier hosts have limits I must check before you choose one.
+- Risk: guest names and contacts are personal data. Needs a retention rule, access only for the hotel, and a staff login.
+- Fallback: if you prefer, I keep the site frontend-only (Option 3) and this section is dropped.

@@ -12,3 +12,10 @@
 - Themes: light (default), dark, high contrast. Three of the allowed six.
 - Arabic: dictionary and RTL layout exist and are previewed on /design-system. Header language switch is off (SITE.arabicEnabled=false) until Arabic copy is approved. Arabic strings so far are unproofread.
 - Skills: ui-pack:tailwind, ui-pack:shadcn and react-pack:* are not in this session's skill list, so they were not used. impeccable was loaded; its context launcher was not executable, so project context was read directly.
+
+## Phase 5 (UX writing)
+- Copy deck lives in src/i18n/dict.ts (typed en and ar, same keys enforced by tests). Rules are in the file header.
+- Honesty: no string says a stay is booked, sent or paid. The confirmation says "This is not a booking" and that the hotel must reply.
+- Arabic is a working draft, unproofread. Header language switch stays off.
+- Message templates for WhatsApp and email are copy (book.message.*). Contact values are not in the copy; they go in the Phase 6 config.
+- Backend: owner said "do it" to my recommendation, Option 1 (PostgreSQL that blocks overlapping room dates). This changes SPEC section 2 ("backend out of scope"), so it is written below as a proposed amendment. No backend code is written until the owner approves it.
